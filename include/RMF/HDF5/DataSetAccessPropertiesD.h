@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/DataSetAccessPropertiesD.h
- *  \brief Handle read/write of Model data from/to files.
+ *  \brief Declaration of RMF::HDF5::DataSetAccessPropertiesD.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

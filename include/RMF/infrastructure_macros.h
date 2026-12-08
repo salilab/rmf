@@ -1,6 +1,6 @@
 /**
  *  \file RMF/infrastructure_macros.h
- *  \brief Various general useful macros for IMP.
+ *  \brief Various general useful macros for RMF.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

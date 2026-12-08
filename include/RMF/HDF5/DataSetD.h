@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/DataSetD.h
- *  \brief Handle read/write of Model data from/to files.
+ *  \brief Declaration of RMF::HDF5::DataSetD.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,5 +1,5 @@
 /*
- * \file RMF/RMF_config.h
+ * \file RMF/config.h
  * \brief Configuration and utility macros
  *        Provide version information, plus macros to mark functions and
  *        classes as exported from a DLL/.so and to set up namespaces.

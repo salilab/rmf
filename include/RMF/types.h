@@ -1,6 +1,6 @@
 /**
  *  \file RMF/types.h
- *  \brief Default implementation for types.h
+ *  \brief Default implementation for types.h.
 
  *  Use RMF_TYPES_HEADER to replace it with another header.
  *

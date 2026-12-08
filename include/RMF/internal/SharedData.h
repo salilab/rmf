@@ -1,6 +1,6 @@
 /**
  *  \file RMF/internal/SharedData.h
- *  \brief Handle read/write of Model data from/to files.
+ *  \brief Declaration of RMF::internal::SharedData, which stores all data for an open file.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *
