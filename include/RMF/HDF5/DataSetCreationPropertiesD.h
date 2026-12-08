@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/DataSetCreationPropertiesD.h
- *  \brief Declaration of RMF::HDF5::DataSetCreationPropertiesD.
+ *  \brief Manage properties for creating HDF5 data sets.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

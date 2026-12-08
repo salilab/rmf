@@ -1,6 +1,6 @@
 /**
  *  \file RMF/NodeConstHandle.h
- *  \brief Declaration of NodeConstHandle.
+ *  \brief A handle for read-only access to a node in the hierarchy.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

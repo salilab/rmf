@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/ConstFile.h
- *  \brief Declaration of RMF::HDF5::ConstFile.
+ *  \brief A handle to a read-only HDF5 file.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,6 +1,6 @@
 /**
  *  \file RMF/NodeHandle.h
- *  \brief Declaration of NodeHandle.
+ *  \brief A handle for accessing and modifying a node in the hierarchy.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,6 +1,6 @@
 /**
  *  \file RMF/Enum.h
- *  \brief Declaration of RMF::Enum.
+ *  \brief A strong enum with an associated string name for each value.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

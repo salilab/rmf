@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/DataSetAccessPropertiesD.h
- *  \brief Declaration of RMF::HDF5::DataSetAccessPropertiesD.
+ *  \brief Manage properties controlling access to HDF5 data sets.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

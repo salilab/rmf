@@ -1,6 +1,6 @@
 /**
  *  \file RMF/FileConstHandle.h
- *  \brief Declaration for RMF::FileConstHandle.
+ *  \brief A handle for a read-only RMF file.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/MutableAttributes.h
- *  \brief Declaration of RMF::HDF5::MutableAttributes.
+ *  \brief Read and write the attributes of an HDF5 object.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

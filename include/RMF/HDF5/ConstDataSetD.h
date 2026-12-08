@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/ConstDataSetD.h
- *  \brief Declaration of RMF::HDF5::ConstDataSetD.
+ *  \brief Read-only access to an HDF5 data set.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

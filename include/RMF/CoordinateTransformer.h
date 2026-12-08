@@ -1,6 +1,6 @@
 /**
  *  \file RMF/CoordinateTransformer.h
- *  \brief Declare the RMF::CoordinateTransformer class.
+ *  \brief Transform coordinates from a nested reference frame into the global one.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

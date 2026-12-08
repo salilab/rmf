@@ -1,6 +1,6 @@
 /**
  *  \file RMF/BufferHandle.h
- *  \brief Declare RMF::BufferHandle.
+ *  \brief Manage a shared buffer for storing an RMF.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

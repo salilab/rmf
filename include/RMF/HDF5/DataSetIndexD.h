@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/DataSetIndexD.h
- *  \brief Declaration of RMF::HDF5::DataSetIndexD.
+ *  \brief Store an index into an HDF5 data set.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,6 +1,6 @@
 /**
  *  \file RMF/BufferConstHandle.h
- *  \brief Declare RMF::BufferConstHandle.
+ *  \brief Manage a shared buffer for loading an RMF.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

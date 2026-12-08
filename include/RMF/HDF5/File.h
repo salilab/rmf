@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/File.h
- *  \brief Declaration of RMF::HDF5::File and functions to create and open HDF5 files.
+ *  \brief A handle to a writable HDF5 file, and functions to create and open HDF5 files.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/ConstGroup.h
- *  \brief Declaration of RMF::HDF5::ConstGroup.
+ *  \brief Read-only access to an HDF5 group.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

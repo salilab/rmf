@@ -1,6 +1,6 @@
 /**
  *  \file RMF/internal/SharedData.h
- *  \brief Declaration of RMF::internal::SharedData, which stores all data for an open file.
+ *  \brief Store all of the data for an open RMF file.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

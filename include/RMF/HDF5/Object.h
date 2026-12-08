@@ -1,6 +1,6 @@
 /**
  *  \file RMF/HDF5/Object.h
- *  \brief Declaration of RMF::HDF5::Object.
+ *  \brief Base class wrapping an HDF5 object.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *

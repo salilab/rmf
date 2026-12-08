@@ -1,6 +1,6 @@
 /**
  *  \file RMF/FileHandle.h
- *  \brief Declaration for RMF::FileHandle.
+ *  \brief A handle for a writable RMF file.
  *
  *  Copyright 2007-2022 IMP Inventors. All rights reserved.
  *
