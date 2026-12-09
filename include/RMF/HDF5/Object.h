@@ -48,7 +48,7 @@ class RMFEXPORT Object {
     return std::string(buf);
   }
 
-  //! Get an object for the file containing the object
+  //! Get an object for the file containing the object.
   File get_file() const;
 
   RMF_SHOWABLE(Object, "Object " << get_name());

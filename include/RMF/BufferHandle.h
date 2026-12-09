@@ -18,10 +18,10 @@
 RMF_ENABLE_WARNINGS
 
 namespace RMF {
-//! Manage a shared buffer for storing a RMF
+//! Manage a shared buffer for storing an RMF.
 class BufferHandle : public BufferConstHandle {
  public:
-  //! Empty buffer
+  //! Empty buffer.
   BufferHandle() : BufferConstHandle(std::vector<char>()) {}
 #if !defined(IMP_DOXYGEN)
   // for pickling

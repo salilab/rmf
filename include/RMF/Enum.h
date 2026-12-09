@@ -39,7 +39,7 @@ struct RMFEXPORT RepresentationTypeTag {
 #endif
 };
 
-//! A strong enum with an associated string name for each value
+//! A strong enum with an associated string name for each value.
 /** A general purpose Enum that has associated names and is type checked in
  * python.*/
 template <class TagT>

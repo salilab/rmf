@@ -93,13 +93,13 @@ RMF_ENABLE_WARNINGS namespace RMF {
     bool get_child_is_data_set(unsigned int i) const;
     ConstGroup get_child_group(unsigned int i) const;
 
-    //! get child group with given name without checks
-    //! - verify group exists using get_has_child()
-    //! and that it's a group using get_child_is_group()
+    //! Get the child group with the given name, without checks.
+    /** Verify that the group exists using get_has_child()
+        and that it's a group using get_child_is_group(). */
     ConstGroup get_child_group(std::string name) const;
 
-    //! returns true if child is group without checks
-    //! - verify child exists using get_has_child()
+    //! Return true if the named child is a group, without checks.
+    /** Verify that the child exists using get_has_child(). */
     bool get_child_is_group(std::string name) const;
   };
 

@@ -36,7 +36,7 @@ RMF_ENABLE_WARNINGS
     @{
  */
 
-//! Implement comparison in a class using field as the variable to compare
+//! Implement comparison in a class using field as the variable to compare.
 /** \param[in] Name the name of the class
  */
 #define RMF_COMPARISONS(Name)
@@ -77,7 +77,7 @@ RMF_ENABLE_WARNINGS
 
 #ifdef RMF_DOXYGEN
 
-//! Implement a hash function for the class
+//! Implement a hash function for the class.
 #define RMF_HASHABLE(name, hashret)
 #else
 

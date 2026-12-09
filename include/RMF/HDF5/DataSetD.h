@@ -83,7 +83,7 @@ class DataSetD : public MutableAttributes<ConstDataSetD<TypeTraits, D> > {
                                      P::get_data_space(), value);
   }
 #endif
-  //! Write a rectangular block starting at ln of size size
+  //! Write a rectangular block starting at ln of size size.
   void set_block(const Index& lb, const Index& size,
                  const typename TypeTraits::Types& value) {
     RMF_IF_CHECK {

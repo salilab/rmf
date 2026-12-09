@@ -205,7 +205,7 @@ class ConstDataSetD : public ConstDataSetAttributes {
                                            get_data_space(), size[D - 1]);
   }
 #endif
-  //! Read a rectangular block starting at ln of size size
+  //! Read a rectangular block starting at ln of size size.
   typename TypeTraits::Types get_block(const Index& lb,
                                        const Index& size) const {
     hsize_t total = 1;
