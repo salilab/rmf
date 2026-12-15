@@ -54,6 +54,8 @@ endif(POLICY CMP0167)
 
 # C++11 can use the boost version
 set(Boost_NO_BOOST_CMAKE ON)
+# Don't warn about Boost versions newer than FindBoost knows about
+set(Boost_NO_WARN_NEW_VERSIONS ON)
 find_package(Boost COMPONENTS filesystem thread program_options iostreams
   REQUIRED)
 
