@@ -1,7 +1,7 @@
 Change Log {#changelog}
 ==========
 
-# HEAD
+# 1.7.3 - 2026-12-16 # {#changelog_1_7_3}
 - The bundled copy of Avro has been updated from a patched fork of
   Avro 1.7.5 to Avro 1.11.5. RMF files written by older versions of RMF
   can still be read, and files written by this version can be read by
